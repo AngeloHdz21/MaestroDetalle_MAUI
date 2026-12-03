@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PruebaAppsMoviles_HernandezAngelo.MainPage"
+             Title="Detalle de Camión">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+            <Label
+                Text="GESTIÓN DE CAMIONES (DETALLE)"
+                FontSize="20"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <Label
+                x:Name="CompaniaInfoLabel"
+                FontSize="15"
+                FontAttributes="Bold"
+                HorizontalOptions="Center" />
+
+            <Label Text="Id del Camión" />
+            <Entry x:Name="IdEntry" Keyboard="Numeric" />
+
+            <Label Text="Id de Compañía" />
+            <Entry x:Name="CompaniaIdEntry" IsReadOnly="True" Keyboard="Numeric" />
+
+            <Label Text="Placa" />
+            <Entry x:Name="PlacaEntry" />
+
+            <Label Text="Marca" />
+            <Entry x:Name="MarcaEntry" />
+
+            <Label Text="Modelo" />
+            <Entry x:Name="ModeloEntry" />
+
+            <Label Text="Capacidad (Toneladas)" />
+            <Entry x:Name="CapacidadEntry" Keyboard="Numeric" />
+
+            <Label Text="Conductor" />
+            <Entry x:Name="ConductorEntry" />
+
+            <Label Text="Estado" />
+            <Entry x:Name="EstadoEntry" />
+
+            <Button x:Name="cmdCrear" Text="Insertar Camión" Clicked="cmdCrear_Clicked" HorizontalOptions="Fill" />
+            <Button x:Name="cmdLeer" Text="Leer Camión por Id" Clicked="cmdLeer_Clicked" HorizontalOptions="Fill" />
+            <Button x:Name="cmdActualizar" Text="Actualizar Camión" Clicked="cmdActualizar_Clicked" HorizontalOptions="Fill" />
+            <Button x:Name="cmdBorrar" Text="Borrar Camión" Clicked="cmdBorrar_Clicked" HorizontalOptions="Fill" />
+            <Button x:Name="cmdVolver" Text="Volver a Compañías" Clicked="cmdVolver_Clicked" HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
